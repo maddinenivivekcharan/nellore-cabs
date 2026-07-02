@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 75 390 390" role="img" aria-labelledby="title desc">
+  <title id="title">Nellore Cabs</title>
+  <desc id="desc">Nellore Cabs navy and gold premium cab logo.</desc>
+  <rect x="22" y="82" width="376" height="376" rx="62" fill="#071227" stroke="#d6a629" stroke-width="14"/>
+  <path d="M124 259c12-31 35-49 72-54h42c36 4 61 22 76 54" fill="none" stroke="#f3c34f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M139 259h142c16 0 29 13 29 29v21H110v-21c0-16 13-29 29-29Z" fill="none" stroke="#f3c34f" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M142 309h136" stroke="#f3c34f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M167 259l13-28h68l15 28" fill="none" stroke="#f3c34f" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="151" cy="317" r="15" fill="none" stroke="#f3c34f" stroke-width="8"/>
+  <circle cx="271" cy="317" r="15" fill="none" stroke="#f3c34f" stroke-width="8"/>
+  <path d="M166 196l28-42 22 34 24-47 25 49 23-33 23 39" fill="none" stroke="#f3c34f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="194" cy="154" r="8" fill="#f3c34f"/>
+  <circle cx="240" cy="141" r="8" fill="#f3c34f"/>
+  <circle cx="288" cy="157" r="8" fill="#f3c34f"/>
+  <text x="210" y="378" text-anchor="middle" fill="#f6d36b" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="54" letter-spacing="7">NELLORE</text>
+  <text x="210" y="423" text-anchor="middle" fill="#f6d36b" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="38" letter-spacing="12">CABS</text>
+</svg>
