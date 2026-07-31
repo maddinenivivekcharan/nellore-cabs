@@ -1,0 +1,31 @@
+{
+  "name": "Nellore Cabs",
+  "short_name": "Nellore Cabs",
+  "description": "Book Nellore Cabs at +91 86860 93803 for local taxi service, airport drops, outstation trips, sedan rentals and Innova Crysta packages across India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#F59E0B",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["travel", "business"],
+  "icons": [
+    {
+      "src": "/favicon-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
