@@ -268,6 +268,38 @@ Deployment method:
 3. Drag and drop the `dist` folder
 4. Netlify publishes the latest version
 
+## Android App
+
+The website has also been wrapped as an Android app using Capacitor.
+
+Android app details:
+
+```txt
+App name: Nellore Cabs
+Package ID: in.nellorecabs.app
+Android project folder: android/
+```
+
+To update the Android app after website changes:
+
+```powershell
+npm run android:sync
+```
+
+To open the Android project:
+
+```powershell
+npm run android:open
+```
+
+For Play Store publishing, open the `android` project in Android Studio and generate a signed Android App Bundle:
+
+```txt
+Build > Generate Signed App Bundle / APK > Android App Bundle
+```
+
+The Play Store requires a signed `.aab` file, app icon, screenshots, privacy policy, store listing details, and a Google Play Console developer account.
+
 ## Domain Setup
 
 The domain used:
